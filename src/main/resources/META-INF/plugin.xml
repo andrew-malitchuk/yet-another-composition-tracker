@@ -1,0 +1,106 @@
+<idea-plugin>
+
+    <id>dev.yact.io.yet-another-composition-tracer</id>
+    <name>YACT - Yet Another Composition Tracer</name>
+    <vendor url="https://github.com/andrew-malitchuk">andrew-malitchuk</vendor>
+
+    <description><![CDATA[
+        <p>
+            <b>YACT (Yet Another Composition Tracer)</b> is a developer tool for Jetpack Compose projects
+            that enhances navigation, code insight, and visual feedback for <code>CompositionLocal</code>
+            usages and theme property definitions.
+        </p>
+
+        <h3>Features</h3>
+        <ul>
+            <li><b>Gutter navigation for CompositionLocal definitions</b> — click the gutter icon next to
+                a <code>compositionLocalOf</code> or <code>staticCompositionLocalOf</code> declaration to
+                jump to all <code>provides</code> sites.</li>
+            <li><b>Gutter navigation for CompositionLocal references</b> — any identifier prefixed with
+                <code>Local</code> gets a gutter icon linking to its provider locations.</li>
+            <li><b>Code Vision lenses</b> — inline hints above CompositionLocal declarations showing
+                provider counts, and above theme class properties showing assignment counts.
+                Click to navigate.</li>
+            <li><b>Color swatches</b> — inline gutter color previews for theme color references resolved
+                from <code>Color(0x...)</code> values in the index.</li>
+            <li><b>Go to Theme Assignment action</b> — press <code>Ctrl+Shift+T</code> to navigate from
+                any theme property reference to its assignment sites.</li>
+        </ul>
+
+        <h3>Supported patterns</h3>
+        <ul>
+            <li>Named arguments in constructor-like calls: <code>Palette(buttonHeight = 48.dp)</code></li>
+            <li>CompositionLocal providers: <code>LocalColors provides LightPalette</code></li>
+            <li>Color constructors: <code>Color(0xFF6200EE)</code></li>
+        </ul>
+    ]]></description>
+
+    <!-- region Dependencies -->
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>org.jetbrains.kotlin</depends>
+    <depends>com.intellij.modules.java</depends>
+
+    <!-- endregion -->
+
+    <!-- region Extensions -->
+
+    <extensions defaultExtensionNs="com.intellij">
+
+        <!-- Notification group for user-facing messages (e.g., "no assignments found") -->
+        <notificationGroup id="YACT Notifications"
+                           displayType="BALLOON"
+                           bundle="messages.YACTBundle"
+                           key="notification.group.yact"/>
+
+        <!-- File-based indexes: the shared data layer that powers all lookups -->
+        <fileBasedIndex implementation="dev.yact.io.source.index.ThemeProviderIndex"/>
+        <fileBasedIndex implementation="dev.yact.io.source.index.ThemeColorIndex"/>
+
+        <!-- Gutter line markers: navigation icons for CompositionLocal definitions and references -->
+        <codeInsight.lineMarkerProvider
+                language="kotlin"
+                implementationClass="dev.yact.io.source.provider.CompositionLocalLineMarkerProvider"/>
+        <codeInsight.lineMarkerProvider
+                language="kotlin"
+                implementationClass="dev.yact.io.source.provider.CompositionLocalReferenceLineMarkerProvider"/>
+
+        <!-- Code Vision: inline lenses showing assignment/provider counts above declarations -->
+        <codeInsight.daemonBoundCodeVisionProvider
+                implementation="dev.yact.io.source.provider.ThemeAssignmentCodeVisionProvider"/>
+        <codeInsight.daemonBoundCodeVisionProvider
+                implementation="dev.yact.io.source.provider.CompositionLocalCodeVisionProvider"/>
+
+        <!-- Color provider: gutter color swatches for theme color references -->
+        <colorProvider implementation="dev.yact.io.source.provider.ThemeColorProvider"/>
+
+    </extensions>
+
+    <extensions defaultExtensionNs="org.jetbrains.kotlin">
+        <supportsKotlinPluginMode supportsK1="true" supportsK2="true"/>
+    </extensions>
+
+    <!-- endregion -->
+
+    <!-- region Actions -->
+
+    <actions>
+        <group id="dev.yact.io.ActionGroup"
+               text="YACT"
+               description="Yet Another Composition Tracer actions"
+               popup="true">
+
+            <action id="dev.yact.io.ThemeNavigation"
+                    class="dev.yact.io.source.action.ThemeNavigationAction"
+                    text="Go to Theme Assignment"
+                    description="Navigates to locations where the theme property under the caret is assigned">
+                <keyboard-shortcut first-keystroke="control shift T" keymap="$default"/>
+            </action>
+
+            <add-to-group group-id="GoToMenu" anchor="last"/>
+        </group>
+    </actions>
+
+    <!-- endregion -->
+
+</idea-plugin>
