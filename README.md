@@ -74,8 +74,8 @@ Above relevant declarations, YACT shows clickable inline hints:
 
 Place the caret on any theme property reference and press the hotkey:
 
-* **Windows/Linux:** <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd>
-* **macOS:** <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd>
+* **Windows/Linux:** <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>G</kbd>
+* **macOS:** <kbd>Cmd</kbd> + <kbd>Option</kbd> + <kbd>G</kbd>
 
 This searches for all assignment sites (named arguments and `provides` expressions) and either:
 
@@ -138,7 +138,7 @@ val DarkPalette = Palette(
 | Kotlin Plugin     | K1 and K2 modes      |
 | JVM               | 21+                  |
 
-## 💡 Feedback & Feature Requests
+## Feedback & Feature Requests
 
 Have an idea for a new feature or found a bug?
 Please [open an issue](https://github.com/andrew-malitchuk/yet-another-composition-tracer/issues) to suggest
@@ -152,7 +152,7 @@ Encountering issues while using YACT? Here are some common situations:
   bar to complete). YACT relies on file-based indexes and is unavailable during dumb mode.
 - **Color swatches not showing** - only `Color(0x...)` hex literals are currently supported. Named colors like
   `Color.Red` or multi-argument constructors are not yet indexed.
-- **Shortcut conflict** - if <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd> is already bound, rebind via
+- **Shortcut conflict** - if <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>G</kbd> is already bound, rebind via
   **Settings** -> **Keymap** -> search for **"Go to Theme Assignment"**.
 
 If you still need assistance, feel free
