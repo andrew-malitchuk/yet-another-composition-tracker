@@ -1,8 +1,8 @@
 <idea-plugin>
 
-    <id>dev.yact.io.yet-another-composition-tracer</id>
-    <name>YACT - Yet Another Composition Tracer</name>
-    <vendor url="https://github.com/andrew-malitchuk">andrew-malitchuk</vendor>
+    <id>dev.yact.io</id>
+    <name>[YACT] Yet Another Composition Tracer</name>
+    <vendor url="https://github.com/andrew-malitchuk">Andrew Malitchuk</vendor>
 
     <description><![CDATA[
         <p>
@@ -23,7 +23,7 @@
                 Click to navigate.</li>
             <li><b>Color swatches</b> — inline gutter color previews for theme color references resolved
                 from <code>Color(0x...)</code> values in the index.</li>
-            <li><b>Go to Theme Assignment action</b> — press <code>Ctrl+Shift+T</code> to navigate from
+            <li><b>Go to Theme Assignment action</b> — press <code>Ctrl+Shift+G</code> to navigate from
                 any theme property reference to its assignment sites.</li>
         </ul>
 
@@ -33,6 +33,11 @@
             <li>CompositionLocal providers: <code>LocalColors provides LightPalette</code></li>
             <li>Color constructors: <code>Color(0xFF6200EE)</code></li>
         </ul>
+
+        <p>
+            <a href="https://github.com/andrew-malitchuk/yet-another-composition-tracer">GitHub</a> |
+            <a href="https://github.com/andrew-malitchuk/yet-another-composition-tracer/issues">Issues &amp; Feature Requests</a>
+        </p>
     ]]></description>
 
     <!-- region Dependencies -->
@@ -94,7 +99,8 @@
                     class="dev.yact.io.source.action.ThemeNavigationAction"
                     text="Go to Theme Assignment"
                     description="Navigates to locations where the theme property under the caret is assigned">
-                <keyboard-shortcut first-keystroke="control shift T" keymap="$default"/>
+                <keyboard-shortcut first-keystroke="control shift G" keymap="$default"/>
+                <keyboard-shortcut first-keystroke="meta alt G" keymap="Mac OS X 10.5+" replace-all="true"/>
             </action>
 
             <add-to-group group-id="GoToMenu" anchor="last"/>

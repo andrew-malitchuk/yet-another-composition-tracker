@@ -16,7 +16,7 @@ import org.jetbrains.kotlin.psi.*
 /**
  * Editor action that navigates from a theme property reference to its assignment sites.
  *
- * Bound to the `Ctrl+Shift+T` keyboard shortcut, this action reads the identifier under
+ * Bound to the `Ctrl+Shift+G` keyboard shortcut, this action reads the identifier under
  * the caret, queries [ThemeProviderIndexQuery] for all locations where that property is
  * assigned (via named arguments or `provides` expressions), and opens a navigation popup
  * if multiple targets are found — or jumps directly if there is exactly one.

@@ -15,7 +15,7 @@ Navigates from the identifier under the caret to all locations where that theme 
 is assigned. Queries `ThemeProviderIndexQuery` for both `provides` expressions and named
 argument assignments.
 
-- **Shortcut**: `Ctrl+Shift+T`
+- **Shortcut**: `Ctrl+Shift+G`
 - **Availability**: Kotlin files only, disabled during dumb mode (indexing)
 - **Behavior**: Opens a popup if multiple targets exist, or jumps directly for a single target.
   Shows a balloon notification when no assignments are found.
