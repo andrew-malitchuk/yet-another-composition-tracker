@@ -38,7 +38,7 @@ import java.awt.event.MouseEvent
  *
  * @see ThemeAssignmentCodeVisionProvider for a similar lens targeting theme class properties
  */
-class CompositionLocalCodeVisionProvider : DaemonBoundCodeVisionProvider {
+public class CompositionLocalCodeVisionProvider : DaemonBoundCodeVisionProvider {
     private companion object {
         private val LOG = logger<CompositionLocalCodeVisionProvider>()
     }

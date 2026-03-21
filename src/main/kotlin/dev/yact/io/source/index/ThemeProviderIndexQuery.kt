@@ -17,7 +17,7 @@ import org.jetbrains.kotlin.psi.*
  * where the property is assigned. This two-phase approach (index for fast file lookup,
  * then targeted PSI walk) keeps the index lightweight while still enabling precise navigation.
  */
-object ThemeProviderIndexQuery {
+public object ThemeProviderIndexQuery {
 
     /**
      * Describes the kind of match found during a PSI traversal.
@@ -27,7 +27,7 @@ object ThemeProviderIndexQuery {
      * - [NAMED_ARG] — a named argument in a constructor-like call (e.g., `Palette(buttonHeight = 48.dp)`),
      *   where the matched element is the argument expression.
      */
-    enum class MatchKind { PROVIDES, NAMED_ARG }
+    public enum class MatchKind { PROVIDES, NAMED_ARG }
 
     /**
      * A single match result pairing the resolved PSI element with its [MatchKind].
@@ -35,7 +35,7 @@ object ThemeProviderIndexQuery {
      * @property element the PSI element representing the assigned/provided value
      * @property kind whether this match came from a `provides` expression or a named argument
      */
-    data class MatchResult(val element: PsiElement, val kind: MatchKind)
+    public data class MatchResult(val element: PsiElement, val kind: MatchKind)
 
     /**
      * Finds all PSI elements that assign or provide a value for the given [propertyName].
@@ -51,7 +51,7 @@ object ThemeProviderIndexQuery {
      * @param indicator optional progress indicator for cancellation support in background tasks
      * @return a list of [MatchResult] entries, one per assignment/provider site found
      */
-    fun findMatches(
+    public fun findMatches(
         project: Project,
         propertyName: String,
         scope: GlobalSearchScope = GlobalSearchScope.projectScope(project),

@@ -32,7 +32,7 @@ import org.jetbrains.kotlin.psi.KtNameReferenceExpression
  *
  * @see CompositionLocalLineMarkerProvider for markers on CompositionLocal *definition* sites
  */
-class CompositionLocalReferenceLineMarkerProvider : RelatedItemLineMarkerProvider() {
+public class CompositionLocalReferenceLineMarkerProvider : RelatedItemLineMarkerProvider() {
 
     /**
      * Inspects each PSI element and adds a gutter marker if it is a reference to a CompositionLocal

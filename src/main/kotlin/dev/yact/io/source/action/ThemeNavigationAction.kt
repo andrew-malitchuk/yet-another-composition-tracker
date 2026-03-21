@@ -33,7 +33,7 @@ import org.jetbrains.kotlin.psi.*
  *
  * @see ThemeProviderIndexQuery for the underlying search logic
  */
-class ThemeNavigationAction : AnAction() {
+public class ThemeNavigationAction : AnAction() {
     private companion object {
         private val LOG = logger<ThemeNavigationAction>()
 
@@ -42,7 +42,7 @@ class ThemeNavigationAction : AnAction() {
     }
 
     /** Specifies that action visibility/enablement is computed on a background thread. */
-    override fun getActionUpdateThread() = ActionUpdateThread.BGT
+    override fun getActionUpdateThread(): ActionUpdateThread = ActionUpdateThread.BGT
 
     /**
      * Controls action visibility and enablement based on the current editor context.

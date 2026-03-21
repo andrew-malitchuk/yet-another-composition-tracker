@@ -26,7 +26,7 @@ import org.jetbrains.kotlin.psi.KtTreeVisitorVoid
  * @see ThemeProviderIndexQuery for querying matched PSI elements from this index
  * @see ThemeColorIndex for a complementary index that also extracts color integer values
  */
-class ThemeProviderIndex : ScalarIndexExtension<String>() {
+public class ThemeProviderIndex : ScalarIndexExtension<String>() {
 
     override fun getName(): ID<String, Void> = NAME
 
@@ -94,9 +94,9 @@ class ThemeProviderIndex : ScalarIndexExtension<String>() {
     /** The index depends on file content, so it is rebuilt when a Kotlin file changes. */
     override fun dependsOnFileContent(): Boolean = true
 
-    companion object {
+    public companion object {
         /** Unique identifier used to reference this index from queries and other extensions. */
-        val NAME: ID<String, Void> = ID.create("dev.yact.io.ThemeProviderIndex")
+        public val NAME: ID<String, Void> = ID.create("dev.yact.io.ThemeProviderIndex")
 
         /**
          * Common Compose framework argument names that should be excluded from indexing.

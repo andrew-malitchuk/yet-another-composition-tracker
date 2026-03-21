@@ -36,7 +36,7 @@ import org.jetbrains.kotlin.psi.*
  * @see CompositionLocalCodeVisionProvider for the CompositionLocal-focused lens
  * @see ThemeProviderIndex for the underlying file-based index
  */
-class ThemeAssignmentCodeVisionProvider : DaemonBoundCodeVisionProvider {
+public class ThemeAssignmentCodeVisionProvider : DaemonBoundCodeVisionProvider {
     private companion object {
         private val LOG = logger<ThemeAssignmentCodeVisionProvider>()
     }

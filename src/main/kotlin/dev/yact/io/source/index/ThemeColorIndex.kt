@@ -23,10 +23,10 @@ import org.jetbrains.kotlin.psi.*
  * @see ThemeProviderIndex for the complementary scalar index that tracks property existence only
  * @see dev.yact.io.source.provider.ThemeColorProvider for the gutter color swatch consumer
  */
-class ThemeColorIndex : FileBasedIndexExtension<String, Int>() {
-    companion object {
+public class ThemeColorIndex : FileBasedIndexExtension<String, Int>() {
+    public companion object {
         /** Unique identifier used to reference this index from queries and other extensions. */
-        val NAME = ID.create<String, Int>("dev.yact.io.ThemeColorIndex")
+        public val NAME: ID<String, Int> = ID.create<String, Int>("dev.yact.io.ThemeColorIndex")
 
         /**
          * Regex for cleaning hex color literals before parsing.

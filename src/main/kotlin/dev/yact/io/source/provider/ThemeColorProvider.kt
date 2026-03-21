@@ -31,7 +31,7 @@ import java.awt.Color
  *
  * @see ThemeColorIndex for the underlying index that maps property names to ARGB integers
  */
-class ThemeColorProvider : ElementColorProvider {
+public class ThemeColorProvider : ElementColorProvider {
 
     /**
      * Resolves a color for the given PSI element, if it references a known theme color property.

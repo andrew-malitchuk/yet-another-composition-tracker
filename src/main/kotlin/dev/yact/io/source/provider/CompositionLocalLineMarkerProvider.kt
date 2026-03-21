@@ -31,7 +31,7 @@ import org.jetbrains.kotlin.psi.KtProperty
  * @see CompositionLocalReferenceLineMarkerProvider for markers on CompositionLocal *usage* sites
  * @see ThemeProviderIndex for the underlying file-based index
  */
-class CompositionLocalLineMarkerProvider : RelatedItemLineMarkerProvider() {
+public class CompositionLocalLineMarkerProvider : RelatedItemLineMarkerProvider() {
 
     /**
      * Inspects each PSI element and adds a gutter marker if it is a CompositionLocal definition
