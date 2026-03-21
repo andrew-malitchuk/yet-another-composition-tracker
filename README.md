@@ -1,8 +1,8 @@
 ![img_logo_big_filled.png](docs/img/img_logo_big_filled.png)
 
-[![YACT Plugin](https://img.shields.io/badge/JetBrains-Marketplace-blue)](https://plugins.jetbrains.com/plugin/XXXXX)
-[![Version](https://img.shields.io/jetbrains/plugin/v/XXXXX-yact)](https://plugins.jetbrains.com/plugin/XXXXX-yact)
-[![Rating](https://img.shields.io/jetbrains/plugin/r/rating/XXXXX-yact)](https://plugins.jetbrains.com/plugin/XXXXX-yact)
+[![YACT Plugin](https://img.shields.io/badge/JetBrains-Marketplace-blue)](https://plugins.jetbrains.com/plugin/30820--yact-yet-another-composition-tracer)
+[![Version](https://img.shields.io/jetbrains/plugin/v/30820--yact-yet-another-composition-tracer)](https://plugins.jetbrains.com/plugin/30820--yact-yet-another-composition-tracer)
+[![Rating](https://img.shields.io/jetbrains/plugin/r/rating/30820--yact-yet-another-composition-tracer)](https://plugins.jetbrains.com/plugin/30820--yact-yet-another-composition-tracer)
 
 # YACT
 
