@@ -8,8 +8,7 @@
 
 ## Overview
 
-__YACT__ - Yet Another Composition Tracer - navigate, visualize, and trace Jetpack Compose theme properties and
-`CompositionLocal` providers with ease.
+__YACT__ - Yet Another Composition Tracer - navigate, visualize, and trace Jetpack Compose `CompositionLocal` providers with ease.
 
 YACT is an IntelliJ/Android Studio plugin that brings first-class navigation, Code Vision hints, and color previews
 to your Compose theming layer. Stop guessing where theme values come from - trace them instantly.
