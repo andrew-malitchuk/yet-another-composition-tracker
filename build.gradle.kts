@@ -34,7 +34,14 @@ intellijPlatform {
         }
 
         changeNotes = """
-            Initial version
+            <h3>0.0.1-beta</h3>
+            <ul>
+                <li>Gutter navigation for CompositionLocal definitions and references</li>
+                <li>Code Vision lenses showing provider/assignment counts</li>
+                <li>Color swatches for <code>Color(0x...)</code> theme values</li>
+                <li>Go to Theme Assignment action (<code>Ctrl+Shift+G</code>)</li>
+                <li>K1 and K2 Kotlin plugin support</li>
+            </ul>
         """.trimIndent()
     }
 }
