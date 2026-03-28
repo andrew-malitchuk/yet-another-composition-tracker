@@ -13,6 +13,10 @@ __YACT__ - Yet Another Composition Tracer - navigate, visualize, and trace Jetpa
 YACT is an IntelliJ/Android Studio plugin that brings first-class navigation, Code Vision hints, and color previews
 to your Compose theming layer. Stop guessing where theme values come from - trace them instantly.
 
+[Medium Eng](https://proandroiddev.com/87-results-in-find-usages-fixing-navigation-hell-in-jetpack-compose-326567cd3807)
+
+[Medium Ukr](https://medium.com/@andrew.malitchuk/87-%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D1%96%D0%B2-%D1%83-find-usages-%D0%B2%D0%B8%D1%80%D1%96%D1%88%D1%83%D1%94%D0%BC%D0%BE-%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D1%83-%D0%BD%D0%B0%D0%B2%D1%96%D0%B3%D0%B0%D1%86%D1%96%D1%97-%D0%B2-jetpack-compose-e919b7e96602)
+
 ![Demo](docs/gif/gif_demo_0.gif)
 
 High-res [demo](docs/mov/mov_demo_0.mov).
